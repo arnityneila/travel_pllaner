@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "travel_pllaner": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
